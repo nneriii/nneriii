@@ -26,6 +26,6 @@ I'm a Computer Science student at BINUS University specializing in Database Tech
 - **KostFind** — Web platform development with Supabase and PostgreSQL.
 
 ### 📫 Connect With Me
-- **Portfolio:** [View My Portfolio](PASTE_YOUR_VERCEL_URL)
-- **LinkedIn:** [Connect With Me](https://www.linkedin.com/in/irene-felicia-2778a5325/)
+- **Portfolio:** [View My Portfolio][(https://irene-portfolio-ebon.vercel.app/)]
+- **LinkedIn:** [Connect With Me][(https://www.linkedin.com/in/irene-felicia-2778a5325/)[
 - **Email:** irenefelicia556@gmail.com
